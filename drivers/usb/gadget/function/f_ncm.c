@@ -1157,6 +1157,7 @@ err:
 static enum hrtimer_restart ncm_tx_timeout(struct hrtimer *data)
 {
 	struct f_ncm *ncm = container_of(data, struct f_ncm, task_timer);
+	netdev_tx_t ret;
 
 	/* Only send if data is available. */
 	if (!ncm->timer_stopping && ncm->skb_tx_data) {
@@ -1168,9 +1169,14 @@ static enum hrtimer_restart ncm_tx_timeout(struct hrtimer *data)
 		 * XXX and performed in some way outside of the ndo_start_xmit
 		 * XXX interface.
 		 */
-		ncm->netdev->netdev_ops->ndo_start_xmit(NULL, ncm->netdev);
+		ret = ncm->netdev->netdev_ops->ndo_start_xmit(NULL, ncm->netdev);
 
 		ncm->timer_force_tx = false;
+
+		if (ret == NETDEV_TX_BUSY) {
+			hrtimer_forward_now(data, TX_TIMEOUT_NSECS);
+			return HRTIMER_RESTART;
+		}
 	}
 	return HRTIMER_NORESTART;
 }
