@@ -168,7 +168,7 @@ bengal-iot-idp-usbc-overlay.dtbo-base := bengal-iot.dtb
 bengalp-iot-idp-2gb-overlay.dtbo-base := bengalp-iot-2gb.dtb
 bengalp-iot-idp-usbc-2gb-overlay.dtbo-base := bengalp-iot-2gb.dtb
 bengalp-iot-idp-usbc-overlay.dtbo-base := bengalp-iot.dtb
-P85946-qrd-overlay.dtbo-base := bengal.dtb
+P85946-qrd-overlay.dtbo-base := gta4l.dtb
 else
 dtb-$(CONFIG_ARCH_BENGAL) += bengal-rumi.dtb \
                 bengal-qrd.dtb \
