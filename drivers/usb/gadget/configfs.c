@@ -35,10 +35,6 @@ extern int acc_ctrlrequest_composite(struct usb_composite_dev *cdev,
 				const struct usb_ctrlrequest *ctrl);
 void acc_disconnect(void);
 #endif
-#ifdef CONFIG_USB_ANDROID_SAMSUNG_COMPOSITE
-extern int terminal_ctrl_request(struct usb_composite_dev *cdev,
-				const struct usb_ctrlrequest *ctrl);
-#endif
 #ifdef CONFIG_USB_DUN_SUPPORT
 extern int modem_misc_register(void);
 #endif
@@ -50,17 +46,9 @@ static int gadget_index;
 
 struct device *create_function_device(char *name)
 {
-	if (android_device && !IS_ERR(android_device)) {
-#ifdef CONFIG_USB_ANDROID_SAMSUNG_COMPOSITE
-		if (!strcmp(name, "terminal_version"))
-			return android_device;
-		else
-#endif
-		{
+	if (android_device && !IS_ERR(android_device))
 		return device_create(android_class, android_device,
 			MKDEV(0, index++), NULL, name);
-		}
-	}
 	else
 		return ERR_PTR(-EINVAL);
 }
@@ -1771,10 +1759,6 @@ static int android_setup(struct usb_gadget *gadget,
 				break;
 		}
 	}
-#ifdef CONFIG_USB_ANDROID_SAMSUNG_COMPOSITE
-	if (value < 0)
-		value = terminal_ctrl_request(cdev, c);
-#endif
 
 #ifdef CONFIG_USB_F_NCM
 	if (value < 0)
