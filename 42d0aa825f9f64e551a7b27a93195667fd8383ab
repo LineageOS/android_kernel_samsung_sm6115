@@ -34,6 +34,24 @@
       "parentUuid": "180a7199_4f56dd4a",
       "revId": "42d0aa825f9f64e551a7b27a93195667fd8383ab",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3369b314_c986a1e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-14T10:40:50Z",
+      "side": 1,
+      "message": "It actually fixes unreliable ncm USB tethering which stalls after a while otherwise.",
+      "parentUuid": "0d858c9a_b956c792",
+      "revId": "42d0aa825f9f64e551a7b27a93195667fd8383ab",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
