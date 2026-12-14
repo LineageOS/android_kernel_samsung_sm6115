@@ -16,6 +16,24 @@
       "message": "Should go to common?",
       "revId": "42d0aa825f9f64e551a7b27a93195667fd8383ab",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d858c9a_b956c792",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-14T09:33:31Z",
+      "side": 1,
+      "message": "Well if it touches common, it goes to common by default. It should also come with a comment on what it actually fixes.",
+      "parentUuid": "180a7199_4f56dd4a",
+      "revId": "42d0aa825f9f64e551a7b27a93195667fd8383ab",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
