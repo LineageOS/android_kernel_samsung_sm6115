@@ -52,6 +52,24 @@
       "parentUuid": "0d858c9a_b956c792",
       "revId": "42d0aa825f9f64e551a7b27a93195667fd8383ab",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5af086c_fec1ef1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9760
+      },
+      "writtenOn": "2026-12-17T12:27:05Z",
+      "side": 1,
+      "message": "The same problem is present in sm8150. Verified on hotdog and guacamole.",
+      "parentUuid": "3369b314_c986a1e4",
+      "revId": "42d0aa825f9f64e551a7b27a93195667fd8383ab",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
